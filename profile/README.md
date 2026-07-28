@@ -3,4 +3,4 @@ We are an organisation focused on developing tools and documentation for Scooby-
 
 ## Useful Links
 - [Scooby Doo Speedrunning Discord Server](https://discord.com/invite/4S27tcf)
-- [Documentation](https://github.com/Mystery-Mayhem-Modding/Mayhem-Documentation/wiki)
+- [Mystery Mayhem Documentation](https://github.com/Mystery-Mayhem-Modding/Mayhem-Documentation/wiki)
